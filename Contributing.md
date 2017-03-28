@@ -67,5 +67,6 @@ raison de refus d'un **Pull Request**. Les fonctions de tests doivent être éga
 
 La syntaxe utilisée pour la documentation est la **JavaDoc**. Assurez-vous de
 respecter la syntaxe afin que la génération de la documentation soit facilitée.
+**Vous devez IMPERATIVEMENT documenter le tag @author afin de pouvoir vous adresser un éventuel retour**
 
 → [Documentation d'Oracle](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html)
