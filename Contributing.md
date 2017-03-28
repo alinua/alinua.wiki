@@ -78,7 +78,7 @@ Afin d'assurer une homogénéité du code source, il va être nécessaire d'util
 
 ### Tabulations
 
-Les tabulations seront représentées par une succession de 4 espaces. Les éditeurs de texte et IDE modernes sont capables de convertir facilement les tabulations en espaces.
+Les tabulations seront représentées par une succession de **4 espaces**. Les éditeurs de texte et IDE modernes sont capables de convertir facilement les tabulations en espaces.
 
 ### Accolades
 
