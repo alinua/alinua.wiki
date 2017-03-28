@@ -71,3 +71,21 @@ respecter la syntaxe afin que la génération de la documentation soit facilité
 **Vous devez IMPERATIVEMENT documenter le tag @author afin de pouvoir vous adresser un éventuel retour**
 
 → [Documentation d'Oracle](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html)
+
+## Nomenclature de langage
+
+Afin d'assurer une homogénéité du code source, il va être nécessaire d'utiliser une syntaxe commune.
+
+### Tabulations
+
+Les tabulations seront représentées par une succession de 4 espaces. Les éditeurs de texte et IDE modernes sont capables de convertir facilement les tabulations en espaces.
+
+### Accolades
+
+Les accolades seront placées de la manière suivante:
+
+```
+public function {
+
+}
+```
