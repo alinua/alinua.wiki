@@ -56,10 +56,14 @@ Alinua via (le nom de branche est **obligatoire** dans ce cas):
 git pull upstream <nom_branche>
 ```
 
+## Test avec JUnit
+
+Afin de s'assurer une stabilité du dépôt, il est nécessaire de réaliser des tests. Pour cela, le framework JUnit sera utilisé : se référer au [document afférent](https://alinua.slack.com/messages/C43SD4X1P/).
+
 ## Documentation du code source
 
 La documentation du code source est une étape importante. Elle sera même une
-raison de refus d'un **Pull Request**.
+raison de refus d'un **Pull Request**. Les fonctions de tests doivent être également documentées.
 
 La syntaxe utilisée pour la documentation est la **JavaDoc**. Assurez-vous de
 respecter la syntaxe afin que la génération de la documentation soit facilitée.
